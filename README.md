@@ -112,3 +112,5 @@ src/shopassist/
   cli.py                 the two commands
 tests/                   unit tests with a fake model (no network); the golden test proves every scenario can be handled correctly
 ```
+
+
