@@ -1,6 +1,6 @@
 # ShopAssist: a customer-support AI agent
 
-Course project: *Design and Development of an AI Agent for a Business Application* (Computers and Society).
+Course project: *Design and Development of an AI Agent for a Business Application*.
 
 **The problem.** An online store gets the same support emails all day ("where is my order?", "it arrived broken"). Staff answer
 slowly, and refund rules are applied inconsistently. **ShopAssist** is an AI agent that reads a customer's email, looks up the order
